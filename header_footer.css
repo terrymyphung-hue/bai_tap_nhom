@@ -102,3 +102,33 @@ body{
 .apps{
     font-size: 24px;
 }
+.find{
+    font-weight: 600;
+    font-size: 50px;
+}
+.filters{
+    width: 132px;
+    height: 46px;
+    border: 1px solid #E0E0E0;
+    color: #676562;
+    background-color: white;
+}
+.Relevency{
+    width: 171px;
+    height: 46px;
+    font-size: 20px;
+    font-weight: 500;
+    border: 1px solid #E0E0E0;
+    color: black;
+    background-color: white;
+}
+.row3th{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.sort_by{
+    display: flex;
+    gap: 14px;
+    align-items: center;
+}
