@@ -163,3 +163,15 @@ body{
     height: 78px;
     line-height: 26px;
 }
+.two{
+    display: flex;
+    justify-self: center;
+}
+.two button{
+    width: 158px;
+    height: 62px;
+    font-size: 19px;
+    color: #FFFFFF;
+    background-color: #018294;
+    border: none;
+}
