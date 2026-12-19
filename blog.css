@@ -1,3 +1,7 @@
+*{
+    margin: 0;
+    padding: 0;
+}
 .head2foot{
     width: 1440px;
     padding: 30px 135px;
@@ -5,12 +9,13 @@
 }
 body{
     background-color: #F2EDE6;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 16px;
 }
 .girl{
     background-size: cover;
 }
 .Header{
-    font-size: 16px;
     display: flex;
     justify-content: space-between;
     color: #676562;
