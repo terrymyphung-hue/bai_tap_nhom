@@ -103,8 +103,11 @@ body{
     font-size: 24px;
 }
 .find{
+    margin-top: 100px;
     font-weight: 600;
     font-size: 50px;
+    margin-bottom: 35px;
+    margin-left: 132px;
 }
 .filters{
     width: 132px;
@@ -123,6 +126,8 @@ body{
     background-color: white;
 }
 .row3th{
+    width: 1170px;
+    margin: 0 auto;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -131,4 +136,68 @@ body{
     display: flex;
     gap: 14px;
     align-items: center;
+}
+.photos{
+    width: 370px;
+    height: 310px;
+    display: block;
+    background-size: cover;
+    background-position: center;
+}
+.heart{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+.optional{
+    margin-top: 70px;
+    display: grid;
+    grid-template-columns: 370px 370px 370px;
+    grid-template-rows: 423px 423px 423px 423px;
+    column-gap: 30px;
+    row-gap: 40px;
+}
+.optional{
+    width: 100%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+.starr{
+    color: #F7D047;
+}
+.rating{
+    display: flex;
+    justify-content: space-between;
+    color: #566363;
+    align-items: center;
+    font-size: 18px;
+}
+.pricie{
+    color: black;
+    font-size: 19px;
+    font-weight: 500;
+}
+.goods{
+    color:#676562 ;
+}
+.namie{
+    font-size: 20px;
+    font-weight: 500;
+}
+.fa-heart{
+    font-size: 20px;
+}
+.loaddie{
+    background-color: #018294;
+    color: #E0E0E0;
+    border: none;
+    width: 162px;
+    height: 60px;
+    font-size: 19px;
+    font-weight: 500;
+}
+.loadie{
+   text-align: center;
+   margin-top: 55px;
 }
