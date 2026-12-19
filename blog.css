@@ -102,3 +102,9 @@ body{
 .apps{
     font-size: 24px;
 }
+.center{
+    width: 1170px;
+    height: 1636px;
+    max-width: 100%;
+    margin: auto;
+}
