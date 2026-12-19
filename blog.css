@@ -133,3 +133,32 @@ body{
     justify-self: center;
     margin-bottom: 70px;
 }
+.one{
+    width: 1170px;
+    height: 1331px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 30px;
+}
+.one div{
+    width: 370px;
+    height: 391px;
+}
+.one img{
+    width: 370px;
+    height: 265px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+.one h4{
+    margin-bottom: 20px;
+    font-weight: 500;
+    font-style: Medium;
+    font-size: 28px;
+    line-height: 34px;
+}
+.one p{
+    width: 354px;
+    height: 78px;
+    line-height: 26px;
+}
